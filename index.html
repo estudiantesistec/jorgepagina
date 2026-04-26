@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jorge Danilo Garcia Perez | Mecánico</title>
+
+<!-- Google Fonts -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h1{
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+    display:grid;
+    place-items:center;
+    text-align:center;
+    height:100vh;
+    padding-top:60px;
+}
+
+.hero img{
+    width:180px;
+    border-radius:50%;
+    border:4px solid #38bdf8;
+    margin:20px 0;
+}
+
+/* SECTIONS */
+section{
+    padding:80px 20px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* CARDS */
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    transition:transform 0.6s;
+    transform-style:preserve-3d;
+}
+
+.card:hover{
+    transform:rotateY(180deg);
+}
+
+.card-inner{
+    transform:rotateY(180deg);
+}
+
+/* ANIMACION SCROLL */
+.fade{
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+}
+
+.fade.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* FORM */
+form{
+    display:grid;
+    gap:15px;
+    max-width:500px;
+    margin:auto;
+}
+
+input, textarea{
+    padding:10px;
+    border:none;
+    border-radius:10px;
+}
+
+button{
+    padding:12px;
+    background:#38bdf8;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp{
+    display:block;
+    margin-top:20px;
+    text-align:center;
+    background:#25D366;
+    padding:15px;
+    border-radius:10px;
+    text-decoration:none;
+    color:white;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+    nav{
+        flex-direction:column;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+    <h1>🔧 Jorge</h1>
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre">Sobre mí</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+    <div>
+        <h1>👨‍🔧 Jorge Danilo Garcia Perez</h1>
+        <h2>Mecánico Profesional 🚗</h2>
+        <img src="mi foto.jpg" alt="foto">
+        <p>Reparaciones confiables, rápidas y garantizadas.</p>
+    </div>
+</section>
+
+<!-- SOBRE -->
+
+<section id="sobre" class="fade">
+    <h2>👤 ¿Quién soy?</h2>
+    <p>Soy un mecánico con experiencia en diagnóstico y reparación de vehículos, comprometido con ofrecer soluciones rápidas y efectivas.</p>
+
+```
+<h2>🎯 Misión</h2>
+<p>Brindar servicios mecánicos de alta calidad con honestidad y responsabilidad.</p>
+
+<h2>🚀 Visión</h2>
+<p>Ser reconocido como uno de los mejores mecánicos de la región.</p>
+```
+
+</section>
+
+<!-- SERVICIOS -->
+
+<section id="servicios" class="fade">
+    <h2>🛠️ Especialidades</h2>
+    <div class="grid">
+        <div class="card">🔧 Reparación de motores</div>
+        <div class="card">🚗 Diagnóstico computarizado</div>
+        <div class="card">🛢️ Cambio de aceite</div>
+    </div>
+
+```
+<h2>📁 Proyectos</h2>
+<div class="grid">
+    <div class="card">Restauración de vehículos clásicos</div>
+    <div class="card">Mantenimiento de flotas</div>
+    <div class="card">Reparaciones generales</div>
+</div>
+```
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto" class="fade">
+    <h2>📞 Contáctame</h2>
+
+```
+<form>
+    <input type="text" placeholder="Nombre" required>
+    <input type="email" placeholder="Correo" required>
+    <textarea placeholder="Mensaje"></textarea>
+    <button type="submit">Enviar 📩</button>
+</form>
+
+<a class="whatsapp" href="https://wa.me/50249483063" target="_blank">
+    💬 Escríbeme por WhatsApp
+</a>
+```
+
+</section>
+
+<script>
+// SCROLL ANIMATION
+const elements = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+    elements.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if(top < window.innerHeight - 100){
+            el.classList.add('visible');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
